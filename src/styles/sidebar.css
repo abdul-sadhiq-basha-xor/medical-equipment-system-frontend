@@ -1,0 +1,24 @@
+/* src/styles/sidebar.css */
+
+.sidebar {
+  width: 240px;
+  background-color: #0f172a;
+  color: white;
+  padding: 1.5rem;
+}
+
+.sidebar h3 {
+  margin-bottom: 2rem;
+}
+
+.sidebar a {
+  display: block;
+  color: #cbd5f5;
+  text-decoration: none;
+  padding: 0.5rem 0;
+  font-weight: 500;
+}
+
+.sidebar a:hover {
+  color: #ffffff;
+}

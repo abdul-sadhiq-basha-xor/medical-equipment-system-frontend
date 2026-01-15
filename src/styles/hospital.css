@@ -1,0 +1,44 @@
+/* Hospital Dashboard */
+
+.hospital-dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Title */
+.hospital-title {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* Navigation bar */
+.hospital-nav {
+  background: white;
+  padding: 0.8rem 1rem;
+  border-radius: 8px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.hospital-nav a {
+  text-decoration: none;
+  color: #2563eb;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 5px;
+}
+
+.hospital-nav a:hover {
+  background-color: #e0e7ff;
+}
+
+/* Content area for nested pages */
+.hospital-content {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  min-height: 300px;
+}

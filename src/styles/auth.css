@@ -1,0 +1,26 @@
+/* src/styles/auth.css */
+
+.auth-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6784c2, #143071);
+}
+
+.auth-card {
+  background: white;
+  padding: 2rem;
+  width: 350px;
+  border-radius: 8px;
+}
+
+.auth-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  color: #2563eb;
+}
+
+.auth-card button {
+  width: 100%;
+}
